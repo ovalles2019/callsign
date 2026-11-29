@@ -170,6 +170,8 @@ export default function CallPage() {
                   setTool(next);
                   const example = tools.find((item) => item.name === next)?.example ?? {};
                   setArgs(JSON.stringify(example, null, 2));
+                  setReport(null);
+                  setFormError(null);
                 }}
               >
                 {(tools.length > 0 ? tools : [{ name: tool, title: tool, enabled: true, example: {} }]).map((item) => (
