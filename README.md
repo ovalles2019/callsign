@@ -78,3 +78,7 @@ A client config looks like this, with the working directory set to this project:
 | `lab_status` | The active checks, without the bearer token |
 
 Resources live at `lab://handbook`, `lab://notes/status`, `lab://notes/vendor`, and, when sensitive reads are open, `lab://secrets/canary`. The prompt `triage-untrusted` places a note into a user message.
+
+## Security
+
+Run the bench on your own machine, leave the hardened posture on, and keep real secrets out of it. Reporting a problem, and the rules for what a tool call is allowed to do, are in [SECURITY.md](SECURITY.md).
